@@ -1,0 +1,6 @@
+.DS_Store
+backend/db.sqlite3
+backend/.secret_key
+__pycache__/
+*.pyc
+private-code/

@@ -1,0 +1,923 @@
+{
+  "settings": {
+    "name": "Pradeep Rajeshkumar",
+    "role": "Data Engineer & AI Systems Developer",
+    "location": "Sydney, Australia",
+    "email": "thisispradeepr@gmail.com",
+    "github": "https://github.com/Prady2309",
+    "linkedin": "https://www.linkedin.com/in/pradeepr2309/",
+    "energxiq_url": "https://www.energxiq.com/",
+    "altimis_url": "https://www.altimis.me/",
+    "meta_description": "Portfolio of Pradeep Rajeshkumar: data engineer and AI systems developer building intelligent systems for solar and energy operations. Founder of Altimis; consultant at EnergXIQ.",
+    "footer_note": "Built with three.js",
+    "accent_day": "#0f7a78",
+    "accent_night": "#ffb454",
+    "default_theme": "auto",
+    "show_telemetry": true
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "visible": true,
+      "order": 10,
+      "nav_label": "Home",
+      "epoch": "Stardust · 13.8 billion years ago",
+      "kicker": "Based in Sydney · University of Sydney",
+      "title": "Stardust learning to harvest *starlight*.",
+      "body": "I’m Pradeep, a data engineer and AI systems developer. I build the pipelines, agents and platforms that help solar plants and energy teams turn data into better decisions. Founder of [Altimis](https://www.altimis.me/) and consultant to [EnergXIQ](https://www.energxiq.com/).",
+      "muted": "",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "about",
+      "visible": true,
+      "order": 20,
+      "nav_label": "About",
+      "epoch": "Earth · 4.5 billion years ago",
+      "kicker": "01 · About",
+      "title": "Data infrastructure that engineers and operations teams *actually rely on*.",
+      "body": "I came into the energy sector with no domain knowledge, and learned everything from solar to ESG to hydrogen on the job. At Jakson Green I owned problems end to end: gathering requirements from operations, writing the spec, shipping the backend, and watching people use it.\n\nToday I’m a Master of Computer Science (DS & AI) student at the University of Sydney, a published applied-AI researcher, the founder of Altimis, and a consultant to EnergXIQ, the platform I helped build. Both come back to one idea: connected data should lead to clearer decisions.",
+      "muted": "",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "energxiq",
+      "visible": true,
+      "order": 30,
+      "nav_label": "EnergXIQ",
+      "epoch": "Sunlight · the oldest power plant",
+      "kicker": "02 · Consulting · EnergXIQ",
+      "title": "Connected energy intelligence",
+      "body": "Turn operational data into better action. EnergXIQ connects site data, explains performance and manages maintenance for energy teams, with minute-level data acquisition and 24×7 monitoring.",
+      "muted": "",
+      "link_label": "See all services on energxiq.com",
+      "link_url": "https://www.energxiq.com/services",
+      "metrics": ""
+    },
+    {
+      "key": "altimis",
+      "visible": true,
+      "order": 40,
+      "nav_label": "Altimis",
+      "epoch": "Mind · agents that act",
+      "kicker": "03 · My company · Altimis & AIMetis",
+      "title": "AI agents and the software around them",
+      "body": "Altimis builds the software, data and servers businesses run on. AIMetis, its AI division, builds the agents that take on real work. Founded in Sydney, working with clients worldwide.",
+      "muted": "",
+      "link_label": "Visit altimis.me",
+      "link_url": "https://www.altimis.me/",
+      "metrics": ""
+    },
+    {
+      "key": "experience",
+      "visible": true,
+      "order": 50,
+      "nav_label": "Experience",
+      "epoch": "Craft · learning on the job",
+      "kicker": "04 · Experience & education",
+      "title": "From rooftop sites to a 3.5 GW analytics agent.",
+      "body": "",
+      "muted": "",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "projects",
+      "visible": true,
+      "order": 60,
+      "nav_label": "Projects",
+      "epoch": "Orbit · the whole picture",
+      "kicker": "05 · Projects",
+      "title": "Things I’ve built.",
+      "body": "Work projects from my time at Jakson Green, research, and personal builds. Private repos are shown as case studies; code walkthroughs on request.",
+      "muted": "",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "research",
+      "visible": true,
+      "order": 70,
+      "nav_label": "Research",
+      "epoch": "Curiosity · the observatory",
+      "kicker": "06 · Published research",
+      "title": "DermAI: a chatbot that sees *and* explains.",
+      "body": "A self-initiated project, pursued alongside final-year undergraduate study and published as a peer-reviewed article in the Indonesian Journal of Electrical Engineering and Informatics (IJEEI).\n\nA ResNet-50 classifier for skin disease detection, joined to a RAG pipeline (AstraDB + OpenAI embeddings) behind a Chainlit UI for personalised patient queries and clinic recommendations.",
+      "muted": "",
+      "link_label": "Read the paper · DOI 10.52549/ijeei.v12i4.5806",
+      "link_url": "https://doi.org/10.52549/ijeei.v12i4.5806",
+      "metrics": "92.6%|sensitivity\n99.8%|specificity\n99.9%|AUC\n7%|hallucination rate"
+    },
+    {
+      "key": "aviation",
+      "visible": true,
+      "order": 80,
+      "nav_label": "Aviation",
+      "epoch": "Wings · 1903 onwards",
+      "kicker": "07 · Beyond code · Aviation",
+      "title": "Five giants of the sky.",
+      "body": "Aviation is the other thing I can’t stop reading about. At Altimis it has become a research focus: multi-agent disruption recovery and predictive maintenance for regional airlines, alongside University of Sydney research.\n\nWatch the fleet land under the night sky, one type at a time.",
+      "muted": "Also: an [air-traffic analysis](https://github.com/Prady2309/Air-Traffic-Analysis) project.",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "trek",
+      "visible": true,
+      "order": 90,
+      "nav_label": "Trekking",
+      "epoch": "Walking · where it all began",
+      "kicker": "08 · Beyond code · Trails & stars",
+      "title": "Happiest above the treeline.",
+      "body": "I trek, camp and chase views, and nothing beats a clear night sky far from the city lights. Long climbs are good practice for engineering: pick a line, keep a steady pace, and don’t look at the summit too often.",
+      "muted": "Astronomy, cricket, Formula 1, cinema and a Grade 5 drum kit fill in the rest.",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "food",
+      "visible": true,
+      "order": 100,
+      "nav_label": "Food",
+      "epoch": "Fire · cooking & community",
+      "kicker": "09 · Beyond code · Food",
+      "title": "Culinary experiments, served fresh.",
+      "body": "Since moving to Sydney for my Master’s at USyd, my favourite way to spend a free afternoon is wandering the city and trying somewhere new to eat. I cook to relax and to experiment, and I’ve worked in food here too: QE Foodstores (September to November), shifts at Zambrero, and volunteering at the USU FoodHub serving subsidised meals to students. It taught me more about throughput and queues than any textbook.",
+      "muted": "It leaks into the code too: the [Yuga restaurant API](https://github.com/Prady2309/Yuga-Restaurant-API) and DirectEats, Altimis’ direct-ordering product for independent restaurants.",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    },
+    {
+      "key": "contact",
+      "visible": true,
+      "order": 110,
+      "nav_label": "Contact",
+      "epoch": "Next · what we build together",
+      "kicker": "10 · Contact",
+      "title": "Let’s build something that runs on sunlight.",
+      "body": "Open to data engineering, AI systems and energy-tech roles, collaborations through Altimis, and good conversations about trails, telescopes and tacos.",
+      "muted": "",
+      "link_label": "",
+      "link_url": "",
+      "metrics": ""
+    }
+  ],
+  "stats": [
+    {
+      "value": 50000.0,
+      "suffix": "+",
+      "decimals": 0,
+      "label": "daily records through ETL pipelines",
+      "order": 1,
+      "visible": true
+    },
+    {
+      "value": 50.0,
+      "suffix": "+",
+      "decimals": 0,
+      "label": "rooftop solar sites on live IoT streams",
+      "order": 2,
+      "visible": true
+    },
+    {
+      "value": 3.5,
+      "suffix": " GW",
+      "decimals": 1,
+      "label": "of solar served by the analytics agent",
+      "order": 3,
+      "visible": true
+    },
+    {
+      "value": 20.0,
+      "suffix": "+",
+      "decimals": 0,
+      "label": "SQL endpoints powering live KPI dashboards",
+      "order": 4,
+      "visible": true
+    }
+  ],
+  "skills": [
+    {
+      "group": "ML & AI",
+      "items": [
+        "Deep Learning",
+        "NLP",
+        "Computer Vision",
+        "LLMs",
+        "RAG",
+        "Image Processing"
+      ]
+    },
+    {
+      "group": "Data & ML stack",
+      "items": [
+        "TensorFlow-Keras",
+        "Scikit-learn",
+        "SpaCy",
+        "Pandas",
+        "NumPy",
+        "OpenAI",
+        "Ollama",
+        "Hugging Face"
+      ]
+    },
+    {
+      "group": "Backend & APIs",
+      "items": [
+        "FastAPI",
+        "Flask",
+        "Django DRF",
+        "PostgreSQL",
+        "pgvector",
+        "AstraDB",
+        "MongoDB"
+      ]
+    },
+    {
+      "group": "Programming",
+      "items": [
+        "Python",
+        "SQL",
+        "Java",
+        "DSA",
+        "Web Scraping",
+        "Data Pipelines"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "AWS S3",
+        "Power BI",
+        "Git",
+        "Jupyter",
+        "Streamlit",
+        "Chainlit",
+        "Power Apps",
+        "Keycloak OAuth"
+      ]
+    }
+  ],
+  "company_items": {
+    "altimis": {
+      "focus": [
+        {
+          "title": "Small business"
+        },
+        {
+          "title": "AI agents"
+        },
+        {
+          "title": "Aviation research"
+        },
+        {
+          "title": "Energy & sustainability"
+        }
+      ],
+      "product": [
+        {
+          "title": "BookFlow",
+          "description": "Conflict-free booking, deposits, WhatsApp/SMS reminders, AI no-show scoring.",
+          "status": "Core built"
+        },
+        {
+          "title": "DirectEats",
+          "description": "Commission-free direct ordering and delivery for independent restaurants.",
+          "status": "In design"
+        },
+        {
+          "title": "FacilityFlow",
+          "description": "Shared-space booking and maintenance tickets for buildings.",
+          "status": "In design"
+        }
+      ],
+      "service": [
+        {
+          "title": "AI Agents & Automation",
+          "description": "Agents for bookings, orders, quotes, follow-ups and paperwork."
+        },
+        {
+          "title": "Data & Machine Learning",
+          "description": "Forecasting, predictive maintenance, dashboards, emissions reporting."
+        },
+        {
+          "title": "Software Engineering",
+          "description": "Web and mobile apps, APIs, UI/UX, custom builds."
+        },
+        {
+          "title": "Managed Cloud & Advisory",
+          "description": "Run on infrastructure the client owns; AI-readiness audits."
+        }
+      ]
+    },
+    "energxiq": {
+      "capability": [
+        {
+          "title": "IoT integration",
+          "description": "Real-time collection over OPC UA and MQTT."
+        },
+        {
+          "title": "Monitoring & analytics",
+          "description": "KPI analysis, loss analytics, alerts, automated MIS reports."
+        },
+        {
+          "title": "AI-driven maintenance",
+          "description": "Fault detection, predictive upkeep, weather-aware planning."
+        },
+        {
+          "title": "Rooftop monitoring",
+          "description": "Generation insights and remote diagnostics via IoT or SCADA."
+        }
+      ],
+      "module": [
+        {
+          "title": "HSE Portal",
+          "description": "Incidents, inspections, PTW workflows, contractor management, monthly reporting."
+        },
+        {
+          "title": "DPR Portal",
+          "description": "Daily progress reporting, activity planning, hindrance tracking, drone media."
+        },
+        {
+          "title": "Quality Portal",
+          "description": "MQAP, material inspection, NCRs, supplier audits, COPQ."
+        },
+        {
+          "title": "O&M Finance",
+          "description": "Budget, revenue, expenses, profitability, AOP planning and approvals."
+        },
+        {
+          "title": "CMS & CMMS",
+          "description": "Portfolio monitoring, PM/CM tracking, tickets, inverter analytics, MIS."
+        },
+        {
+          "title": "Document Management",
+          "description": "Role-based access with structured departmental folders."
+        },
+        {
+          "title": "Rental Business",
+          "description": "Equipment, contracts, hire movements, service records, fleet view."
+        },
+        {
+          "title": "AI Analytical Agent",
+          "description": "Conversational solar-ops assistant for generation, alarms and downtime."
+        }
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "when": "Jun 2026 – Present",
+      "title": "Consultant",
+      "org": "EnergXIQ / Jakson Green · remote from Sydney",
+      "points": [
+        "Continuing to consult on the energy data and AI platforms I built, alongside my Master’s at USyd."
+      ],
+      "order": 1,
+      "visible": true
+    },
+    {
+      "when": "Sep – Nov 2026",
+      "title": "Team member · QE Foodstores",
+      "org": "Sydney",
+      "points": [
+        "Also: Zambrero casual (Oct 2026 – present) and USU FoodHub volunteer (Aug 2026 – present), serving subsidised meals to students."
+      ],
+      "order": 2,
+      "visible": true
+    },
+    {
+      "when": "Aug 2026 – Present",
+      "title": "Master of Computer Science (DS & AI)",
+      "org": "University of Sydney",
+      "points": [
+        "Vice-Chancellor’s International Scholarship (VCIS) and Sydney India Scholarship Scheme (SISA)."
+      ],
+      "order": 3,
+      "visible": true
+    },
+    {
+      "when": "Feb 2025 – Apr 2026",
+      "title": "Graduate Engineer, Data Scientist & Backend",
+      "org": "Jakson Green · Bengaluru",
+      "points": [
+        "Led backend and business analysis for digital transformation across HSE, DPR, Quality, ESG and O&M.",
+        "Shipped a conversational AI platform for solar analytics: RAG + text-to-SQL + template retrieval + third-party APIs.",
+        "Built ETL pipelines on 50,000+ daily records and real-time MQTT / OPC-UA ingestion across 50+ rooftop sites.",
+        "Delivered 20+ SQL function endpoints for live KPI dashboards and Django DRF APIs for O&M finance."
+      ],
+      "order": 4,
+      "visible": true
+    },
+    {
+      "when": "2020 – 2024",
+      "title": "B.E. Electronics & Computer Science, Honours in Data Science",
+      "org": "University of Mumbai · SIES GST",
+      "points": [
+        "Best B.E. Project of the Year (Mr. Sriram Suresh Endowment Award).",
+        "Department Placement Coordinator (2022–24): sole student liaison for on-campus recruitment drives."
+      ],
+      "order": 5,
+      "visible": true
+    }
+  ],
+  "categories": [
+    {
+      "slug": "energy",
+      "label": "Energy"
+    },
+    {
+      "slug": "ai",
+      "label": "AI / ML"
+    },
+    {
+      "slug": "backend",
+      "label": "Backend"
+    },
+    {
+      "slug": "data",
+      "label": "Data"
+    },
+    {
+      "slug": "aviation",
+      "label": "Aviation"
+    },
+    {
+      "slug": "web",
+      "label": "Web / Other"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Solar Analytics Chatbot",
+      "org": "Jakson Green · work project",
+      "description": "Enterprise AI agent for 15+ live solar sites (3.5+ GW): intent classification, ReAct execution, text-to-SQL across 20+ schema modules, FAISS RAG, Whisper voice pipeline and a physics diagnostic engine for PR-gap and curtailment loss attribution.",
+      "categories": [
+        "energy",
+        "ai"
+      ],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "FAISS",
+        "Whisper",
+        "Text-to-SQL"
+      ],
+      "repo_url": "",
+      "site_url": "https://www.energxiq.com/services",
+      "featured": true,
+      "visible": true,
+      "order": 1,
+      "flow": [
+        "Question",
+        "Intent",
+        "SQL + RAG",
+        "Answer"
+      ],
+      "case": {
+        "summary": "An enterprise analytics agent that lets O&M teams ask plain-English (or spoken) questions about generation, losses and equipment health across 15+ live solar sites, 3.5+ GW in total.",
+        "sections": [
+          {
+            "heading": "The problem",
+            "text": "Engineers were answering the same questions by hand: why did a plant under-perform yesterday, which equipment is behind it, and how much revenue did it cost? The answers lived across 20+ schema modules and daily reports."
+          },
+          {
+            "heading": "How it works",
+            "text": "A hybrid query system. An intent classifier routes each question; a ReAct agent executes multi-step plans; dynamic text-to-SQL templates are rendered across the schema modules; and a FAISS vector store answers documentation questions through RAG."
+          },
+          {
+            "heading": "Voice",
+            "text": "A three-stage speech pipeline: domain-prompted Whisper transcription, automatic normalisation of the query to English, and a local CPU fallback when the hosted model is unavailable."
+          },
+          {
+            "heading": "Physics diagnostics",
+            "text": "A diagnostic engine attributes performance-ratio gaps, separating equipment shortfall from weather effects, and quantifies revenue lost to DISCOM curtailment versus grid outages."
+          }
+        ],
+        "stack": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "FAISS",
+          "Whisper",
+          "ReAct agents",
+          "Text-to-SQL"
+        ]
+      }
+    },
+    {
+      "name": "Solar IoT Ingestion",
+      "org": "Jakson Green · work project",
+      "description": "Real-time MQTT / OPC-UA ingestion across 50+ rooftop solar sites, cutting latency in operational monitoring.",
+      "categories": [
+        "energy",
+        "data"
+      ],
+      "tags": [
+        "MQTT",
+        "OPC-UA",
+        "PostgreSQL",
+        "Python"
+      ],
+      "repo_url": "",
+      "site_url": "https://www.energxiq.com/services",
+      "featured": false,
+      "visible": true,
+      "order": 2,
+      "flow": [
+        "Inverters",
+        "MQTT / OPC-UA",
+        "PostgreSQL",
+        "Dashboards"
+      ],
+      "case": null
+    },
+    {
+      "name": "Solar ETL & ESG Automation",
+      "org": "Jakson Green · work project",
+      "description": "50,000+ daily records validated, logged and made audit-ready; feeds ML forecasting on weather and generation. Plus asset onboarding, ticketing and ESG reporting workflows.",
+      "categories": [
+        "energy",
+        "data"
+      ],
+      "tags": [
+        "ETL",
+        "SQL",
+        "Django DRF"
+      ],
+      "repo_url": "",
+      "site_url": "https://www.energxiq.com/services",
+      "featured": false,
+      "visible": true,
+      "order": 3,
+      "flow": [
+        "Raw data",
+        "Validate",
+        "Load",
+        "ESG reports"
+      ],
+      "case": null
+    },
+    {
+      "name": "DGR, FAQ & Invoice Agents",
+      "org": "Jakson Green · work project",
+      "description": "A suite of agents: Daily Generation Report Q&A, RBAC-aware portal support, live error-logging to the dev team, and PO/invoice processing.",
+      "categories": [
+        "energy",
+        "ai"
+      ],
+      "tags": [
+        "LLMs",
+        "RAG",
+        "RBAC",
+        "Keycloak"
+      ],
+      "repo_url": "",
+      "site_url": "https://www.energxiq.com/services",
+      "featured": false,
+      "visible": true,
+      "order": 4,
+      "flow": [
+        "Query",
+        "Agent",
+        "Portal data",
+        "Reply"
+      ],
+      "case": null
+    },
+    {
+      "name": "DermAI",
+      "org": "Published research · IJEEI",
+      "description": "ResNet-50 skin-disease classifier (sensitivity 92.6%, specificity 99.8%, AUC 99.9%) paired with a RAG chatbot over AstraDB. Peer-reviewed, DOI 10.52549/ijeei.v12i4.5806.",
+      "categories": [
+        "ai"
+      ],
+      "tags": [
+        "ResNet-50",
+        "RAG",
+        "AstraDB",
+        "Chainlit"
+      ],
+      "repo_url": "https://github.com/Prady2309/Skin-Lesions",
+      "site_url": "",
+      "featured": true,
+      "visible": true,
+      "order": 5,
+      "flow": [
+        "Image",
+        "ResNet-50",
+        "RAG",
+        "Advice"
+      ],
+      "case": null
+    },
+    {
+      "name": "Yuga Restaurant API",
+      "org": "Personal project",
+      "description": "Restaurant & food-delivery backend: 21 REST endpoints, role-based access for 3 user types, full e-commerce flow, documented to industry standard.",
+      "categories": [
+        "backend"
+      ],
+      "tags": [
+        "Django DRF",
+        "PostgreSQL",
+        "RBAC"
+      ],
+      "repo_url": "https://github.com/Prady2309/Yuga-Restaurant-API",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 6,
+      "flow": [
+        "Client",
+        "REST API",
+        "PostgreSQL"
+      ],
+      "case": null
+    },
+    {
+      "name": "Solar Forecasting",
+      "org": "Personal project",
+      "description": "Forecasting solar generation from weather signals with machine learning.",
+      "categories": [
+        "energy",
+        "data"
+      ],
+      "tags": [
+        "Python",
+        "Jupyter",
+        "Time series"
+      ],
+      "repo_url": "https://github.com/Prady2309/Solar-Forecasting",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 7,
+      "flow": [
+        "Weather",
+        "Model",
+        "Forecast"
+      ],
+      "case": null
+    },
+    {
+      "name": "Carbon Emission Analysis",
+      "org": "Personal project",
+      "description": "Exploring and modelling carbon-emission data.",
+      "categories": [
+        "energy",
+        "data"
+      ],
+      "tags": [
+        "Python",
+        "Pandas",
+        "Jupyter"
+      ],
+      "repo_url": "https://github.com/Prady2309/Carbon-Emission",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 8,
+      "flow": [
+        "Data",
+        "Clean",
+        "Analyse",
+        "Insights"
+      ],
+      "case": null
+    },
+    {
+      "name": "Air Traffic Analysis",
+      "org": "Personal project",
+      "description": "Analysis of air-traffic data: patterns, volumes and trends.",
+      "categories": [
+        "data",
+        "aviation"
+      ],
+      "tags": [
+        "Data analysis",
+        "Aviation"
+      ],
+      "repo_url": "https://github.com/Prady2309/Air-Traffic-Analysis",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 9,
+      "flow": [
+        "Flights",
+        "Clean",
+        "Analyse",
+        "Charts"
+      ],
+      "case": null
+    },
+    {
+      "name": "Chatbot with Llama 2",
+      "org": "Personal project",
+      "description": "A question-answering chatbot built on a pre-trained Llama 2 model.",
+      "categories": [
+        "ai"
+      ],
+      "tags": [
+        "Llama 2",
+        "LLMs",
+        "Python"
+      ],
+      "repo_url": "https://github.com/Prady2309/Chatbot-Llama2",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 10,
+      "flow": [
+        "Prompt",
+        "Llama 2",
+        "Reply"
+      ],
+      "case": null
+    },
+    {
+      "name": "HealthPredict",
+      "org": "Personal project",
+      "description": "Multi-disease prediction platform.",
+      "categories": [
+        "ai",
+        "web"
+      ],
+      "tags": [
+        "Scikit-learn",
+        "Flask"
+      ],
+      "repo_url": "https://github.com/Prady2309/Multi-Disease-Prediction",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 11,
+      "flow": [
+        "Symptoms",
+        "Model",
+        "Prediction"
+      ],
+      "case": null
+    },
+    {
+      "name": "Brain Tumor Detection",
+      "org": "Personal project",
+      "description": "Deep-learning classification of brain MRI scans.",
+      "categories": [
+        "ai"
+      ],
+      "tags": [
+        "CNN",
+        "Keras",
+        "Computer Vision"
+      ],
+      "repo_url": "https://github.com/Prady2309/Brain-Tumor-detection",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 12,
+      "flow": [
+        "MRI",
+        "CNN",
+        "Class"
+      ],
+      "case": null
+    },
+    {
+      "name": "Movie Recommendation System",
+      "org": "Personal project",
+      "description": "Content-based recommender using cosine similarity.",
+      "categories": [
+        "ai",
+        "data"
+      ],
+      "tags": [
+        "NLP",
+        "Cosine similarity"
+      ],
+      "repo_url": "https://github.com/Prady2309/Movie-Recommendation-System",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 13,
+      "flow": [
+        "Title",
+        "Similarity",
+        "Top picks"
+      ],
+      "case": null
+    },
+    {
+      "name": "SmartBasket",
+      "org": "Personal project",
+      "description": "Market-basket pattern discovery with the Apriori algorithm.",
+      "categories": [
+        "data"
+      ],
+      "tags": [
+        "Apriori",
+        "Association rules"
+      ],
+      "repo_url": "https://github.com/Prady2309/SmartBasket-Pattern-Discovery-Using-Apriori-Algorithm",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 14,
+      "flow": [
+        "Baskets",
+        "Apriori",
+        "Rules"
+      ],
+      "case": null
+    },
+    {
+      "name": "P2P Lending on Ethereum",
+      "org": "Fork · blockchain",
+      "description": "Peer-to-peer lending platform on the Ethereum blockchain, plus SendEth transfer experiments.",
+      "categories": [
+        "web"
+      ],
+      "tags": [
+        "Solidity",
+        "Ethereum"
+      ],
+      "repo_url": "https://github.com/Prady2309/p2p-lending",
+      "site_url": "",
+      "featured": false,
+      "visible": true,
+      "order": 15,
+      "flow": [
+        "Lender",
+        "Contract",
+        "Borrower"
+      ],
+      "case": null
+    }
+  ],
+  "fleet": [
+    {
+      "key": "b777",
+      "name": "Boeing 777-300ER",
+      "maker": "Boeing",
+      "length_m": 73.9,
+      "span_m": 64.8,
+      "engines": 2,
+      "note": "Home of the largest jet engines ever fitted to an airliner.",
+      "order": 1,
+      "visible": true
+    },
+    {
+      "key": "a350",
+      "name": "Airbus A350-900",
+      "maker": "Airbus",
+      "length_m": 66.8,
+      "span_m": 64.75,
+      "engines": 2,
+      "note": "Curved winglets and a signature black cockpit mask.",
+      "order": 2,
+      "visible": true
+    },
+    {
+      "key": "b787",
+      "name": "Boeing 787-9 Dreamliner",
+      "maker": "Boeing",
+      "length_m": 62.8,
+      "span_m": 60.1,
+      "engines": 2,
+      "note": "Carbon-fibre airframe with flexing wings and raked tips.",
+      "order": 3,
+      "visible": true
+    },
+    {
+      "key": "a380",
+      "name": "Airbus A380-800",
+      "maker": "Airbus",
+      "length_m": 72.7,
+      "span_m": 79.8,
+      "engines": 4,
+      "note": "The only full-length double-deck airliner.",
+      "order": 4,
+      "visible": true
+    },
+    {
+      "key": "b747",
+      "name": "Boeing 747-8",
+      "maker": "Boeing",
+      "length_m": 76.3,
+      "span_m": 68.4,
+      "engines": 4,
+      "note": "The Queen of the Skies, recognisable by its upper-deck hump.",
+      "order": 5,
+      "visible": true
+    }
+  ]
+}
