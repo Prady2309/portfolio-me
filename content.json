@@ -9,7 +9,7 @@
     "energxiq_url": "https://www.energxiq.com/",
     "altimis_url": "https://www.altimis.me/",
     "meta_description": "Portfolio of Pradeep Rajeshkumar: data engineer and AI systems developer building intelligent systems for solar and energy operations. Founder of Altimis; consultant at EnergXIQ.",
-    "footer_note": "Built with three.js",
+    "footer_note": "",
     "accent_day": "#0f7a78",
     "accent_night": "#ffb454",
     "default_theme": "auto",
@@ -377,8 +377,8 @@
   "timeline": [
     {
       "when": "Jun 2026 – Present",
-      "title": "Consultant",
-      "org": "EnergXIQ / Jakson Green · remote from Sydney",
+      "title": "Consultant - Backend Development",
+      "org": "EnergXIQ / Jakson Green",
       "points": [
         "Continuing to consult on the energy data and AI platforms I built, alongside my Master’s at USyd."
       ],
@@ -386,11 +386,13 @@
       "visible": true
     },
     {
-      "when": "Sep – Nov 2026",
-      "title": "Team member · QE Foodstores",
-      "org": "Sydney",
+      "when": "Oct 2026 - Present",
+      "title": "Casual Team Member",
+      "org": "Zambrero Darlinghurst",
       "points": [
-        "Also: Zambrero casual (Oct 2026 – present) and USU FoodHub volunteer (Aug 2026 – present), serving subsidised meals to students."
+        "- During morning hours, did the daily prep tasks and managed ingredient restocking by anticipating shifts in customer foot traffic",
+        "- In general, prepared and assembled made-to-order menu items and handled POS transactions, communicating clearly with guests",
+        "and kitchen staff"
       ],
       "order": 2,
       "visible": true
@@ -406,6 +408,30 @@
       "visible": true
     },
     {
+      "when": "Aug 2026 - Present",
+      "title": "Volunteer",
+      "org": "University of Sydney Union (USU)",
+      "points": [
+        "- Assist with preparation and distribution of free and subsidised food to students, maintaining hygiene standards during busy service periods",
+        "- Help plan and run student trips and events, coordinating equipment, supplies, and on-the-day logistics"
+      ],
+      "order": 4,
+      "visible": true
+    },
+    {
+      "when": "Sep – Nov 2026",
+      "title": "Shift Level 1 Clerk - QE Foodstores",
+      "org": "Sydney",
+      "points": [
+        "- Managed independent store opening and closing procedures, ensuring premises security, readiness for trade, and orderly end-of-day handovers",
+        "- Operated the POS system to process customer transactions accurately, handle payments, and resolve checkout queries promptly",
+        "- Delivered friendly customer service on the shop floor while managing stock replenishment, shelf facing, and display presentation",
+        "- Maintained store cleanliness, organised aisles, and safe work areas across busy shifts in line with retail operating standards"
+      ],
+      "order": 5,
+      "visible": true
+    },
+    {
       "when": "Feb 2025 – Apr 2026",
       "title": "Graduate Engineer, Data Scientist & Backend",
       "org": "Jakson Green · Bengaluru",
@@ -415,7 +441,7 @@
         "Built ETL pipelines on 50,000+ daily records and real-time MQTT / OPC-UA ingestion across 50+ rooftop sites.",
         "Delivered 20+ SQL function endpoints for live KPI dashboards and Django DRF APIs for O&M finance."
       ],
-      "order": 4,
+      "order": 6,
       "visible": true
     },
     {
@@ -426,7 +452,7 @@
         "Best B.E. Project of the Year (Mr. Sriram Suresh Endowment Award).",
         "Department Placement Coordinator (2022–24): sole student liaison for on-campus recruitment drives."
       ],
-      "order": 5,
+      "order": 7,
       "visible": true
     }
   ],
