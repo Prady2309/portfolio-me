@@ -390,8 +390,8 @@
       "title": "Casual Team Member",
       "org": "Zambrero Darlinghurst",
       "points": [
-        "- During morning hours, did the daily prep tasks and managed ingredient restocking by anticipating shifts in customer foot traffic",
-        "- In general, prepared and assembled made-to-order menu items and handled POS transactions, communicating clearly with guests",
+        "During morning hours, did the daily prep tasks and managed ingredient restocking by anticipating shifts in customer foot traffic",
+        "In general, prepared and assembled made-to-order menu items and handled POS transactions, communicating clearly with guests",
         "and kitchen staff"
       ],
       "order": 2,
@@ -412,8 +412,8 @@
       "title": "Volunteer",
       "org": "University of Sydney Union (USU)",
       "points": [
-        "- Assist with preparation and distribution of free and subsidised food to students, maintaining hygiene standards during busy service periods",
-        "- Help plan and run student trips and events, coordinating equipment, supplies, and on-the-day logistics"
+        "Assist with preparation and distribution of free and subsidised food to students, maintaining hygiene standards during busy service periods",
+        "Help plan and run student trips and events, coordinating equipment, supplies, and on-the-day logistics"
       ],
       "order": 4,
       "visible": true
@@ -423,10 +423,8 @@
       "title": "Shift Level 1 Clerk - QE Foodstores",
       "org": "Sydney",
       "points": [
-        "- Managed independent store opening and closing procedures, ensuring premises security, readiness for trade, and orderly end-of-day handovers",
-        "- Operated the POS system to process customer transactions accurately, handle payments, and resolve checkout queries promptly",
-        "- Delivered friendly customer service on the shop floor while managing stock replenishment, shelf facing, and display presentation",
-        "- Maintained store cleanliness, organised aisles, and safe work areas across busy shifts in line with retail operating standards"
+        "Managed independent store opening and closing procedures, ensuring premises security, readiness for trade, and orderly end-of-day handovers",
+        "Operated the POS system to process customer transactions accurately, handle payments, and resolve checkout queries promptly, maintaining a friendly customer service."
       ],
       "order": 5,
       "visible": true
